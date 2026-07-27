@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrida do Legislativo — 2ª Edição | 22 de agosto · Goianésia/GO</title>
+<meta name="description" content="Corrida do Legislativo — 2ª Edição. 22 de agosto, em Goianésia/GO. 3km ou 5km, inscrição 100% gratuita. Realização: Câmara Municipal de Goianésia e Sistema OCB/GO.">
+<meta name="theme-color" content="#081050">
+<link rel="icon" href="./assets/logo-corrida.png">
+<link rel="apple-touch-icon" href="./assets/logo-corrida.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Corrida do Legislativo — 2ª Edição">
+<meta property="og:description" content="22 de agosto · 3km ou 5km · Inscrição gratuita. Prepare o tênis e venha participar!">
+<meta property="og:image" content="./assets/logo-corrida.png">
+<meta name="twitter:card" content="summary_large_image">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800;900&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #FFFFFF; color: #081050; font-family: Barlow, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #2074EF; text-decoration: none; }
+  a:hover { color: #FF5A2A; }
+  img { display: block; }
+  @keyframes flutua { 0% { transform: translateX(-50%) translateY(0) } 50% { transform: translateX(-50%) translateY(-14px) } 100% { transform: translateX(-50%) translateY(0) } }
+  @keyframes desliza { 0% { transform: translateX(-6px); opacity: .8 } 50% { transform: translateX(6px); opacity: 1 } 100% { transform: translateX(-6px); opacity: .8 } }
+  @keyframes deslizaEsp { 0% { transform: scaleX(-1) translateX(-6px); opacity: .7 } 50% { transform: scaleX(-1) translateX(6px); opacity: 1 } 100% { transform: scaleX(-1) translateX(-6px); opacity: .7 } }
+  @keyframes pulsa { 0% { transform: scale(1) } 50% { transform: scale(1.05) } 100% { transform: scale(1) } }
+</style>
+</helmet>
+
+<div style="width: 100%; max-width: 480px; margin: 0 auto; overflow-x: hidden; position: relative; background: #FFFFFF">
+
+  <header style="position: sticky; top: 0; z-index: 60; background: #FFFFFF; box-shadow: 0 2px 14px rgba(8,16,80,.12); border-bottom: 1px solid #E8E8EA">
+    <div style="padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+      <a href="#top" style="display: block"><img src="assets/logo-corrida.png" alt="Corrida do Legislativo — 2ª Edição" style="height: 38px; width: auto"></a>
+      <button type="button" onClick="{{ alternarMenu }}" aria-label="Menu" style="width: 46px; height: 46px; flex: 0 0 auto; border: none; border-radius: 14px; background: #E8E8EA; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; cursor: pointer; padding: 0" style-active="background: #D4D4D8">
+        <span style="width: 20px; height: 2.5px; background: #081050; border-radius: 2px"></span>
+        <span style="width: 20px; height: 2.5px; background: #081050; border-radius: 2px"></span>
+        <span style="width: 20px; height: 2.5px; background: #081050; border-radius: 2px"></span>
+      </button>
+    </div>
+    <sc-if value="{{ menuAberto }}" hint-placeholder-val="{{ false }}">
+      <nav style="border-top: 1px solid #E8E8EA; padding: 8px 16px 18px; display: flex; flex-direction: column; gap: 2px">
+        <a href="#sobre" onClick="{{ fecharMenu }}" style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .06em; text-transform: uppercase; color: #081050; padding: 13px 4px; border-bottom: 1px solid #F1F1F4">Sobre</a>
+        <a href="#categorias" onClick="{{ fecharMenu }}" style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .06em; text-transform: uppercase; color: #081050; padding: 13px 4px; border-bottom: 1px solid #F1F1F4">Categorias</a>
+        <a href="#percurso" onClick="{{ fecharMenu }}" style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .06em; text-transform: uppercase; color: #081050; padding: 13px 4px; border-bottom: 1px solid #F1F1F4">Percurso</a>
+        <a href="#inscricoes" onClick="{{ fecharMenu }}" style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .06em; text-transform: uppercase; color: #081050; padding: 13px 4px; border-bottom: 1px solid #F1F1F4">Inscrições</a>
+        <a href="#apoiadores" onClick="{{ fecharMenu }}" style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .06em; text-transform: uppercase; color: #081050; padding: 13px 4px; border-bottom: 1px solid #F1F1F4">Apoiadores</a>
+        <a href="#contato" onClick="{{ fecharMenu }}" style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .06em; text-transform: uppercase; color: #081050; padding: 13px 4px">Contato</a>
+        <a href="#inscricoes" onClick="{{ fecharMenu }}" style="margin-top: 12px; text-align: center; font-family: 'Saira Condensed', sans-serif; font-weight: 800; font-size: 19px; letter-spacing: .05em; text-transform: uppercase; color: #FFFFFF; background: #FF5A2A; padding: 16px; border-radius: 999px; box-shadow: 0 8px 20px rgba(255,90,42,.3)">Inscreva-se grátis</a>
+      </nav>
+    </sc-if>
+  </header>
+
+  <section id="top" style="position: relative; background: #081050; padding: 44px 20px 0; overflow: hidden">
+    <img src="assets/silhueta2.png" alt="" style="position: absolute; top: 30px; left: 50%; width: 330px; transform: translateX(-50%); opacity: .12; animation: flutua 9s ease-in-out infinite; pointer-events: none">
+    
+    <img src="assets/barras.png" alt="" style="position: absolute; bottom: 190px; right: -12px; width: 96px; opacity: .32; animation: deslizaEsp 7.5s ease-in-out infinite; pointer-events: none">
+
+    <div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+      
+      <img src="assets/logo-corrida.png" alt="Corrida do Legislativo — 2ª Edição" style="width: 100%; max-width: 330px; height: auto; filter: drop-shadow(0 14px 26px rgba(0,0,0,.45))">
+      <img src="./22ago.png" alt="22 de agosto" style="width: 363px; max-width: 230px; height: 111px">
+      <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #E8E8EA; text-wrap: pretty">Prepare o tênis, convide a família e os amigos e venha fazer parte desse grande evento esportivo!</p>
+      <a href="#inscricoes" style="width: 100%; text-align: center; font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; color: #081050; background: #80D020; padding: 18px 20px; border-radius: 999px; box-shadow: 0 12px 28px rgba(128,208,32,.34); transition: transform .25s ease-in-out" style-active="transform: scale(.98); color: #081050">Garanta sua vaga gratuita</a>
+
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 18px">
+        <span style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 11px; letter-spacing: .38em; color: #FFFFFF; opacity: .8">REALIZAÇÃO:</span>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 22px; flex-wrap: wrap">
+          <img src="assets/camara-lockup.png" alt="Câmara Municipal de Goianésia — Poder Legislativo, Gestão 2025-2026" style="height: 46px; width: auto; filter: brightness(0) invert(1)">
+          <img src="assets/ocb-lockup.png" alt="Sistema OCB/GO" style="height: 28px; width: auto; filter: brightness(0) invert(1)">
+        </div>
+      </div>
+    </div>
+
+    <img src="assets/duo.png" alt="Corredores" style="position: relative; width: 108%; max-width: none; margin: 18px -4% -4px; height: auto">
+  </section>
+
+  <section id="sobre" style="background: #FFFFFF; padding: 52px 20px">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
+      <span style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .3em; color: #2074EF">SOBRE A CORRIDA</span>
+      <h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 36px; line-height: .98; text-transform: uppercase; color: #081050">A cidade inteira em movimento</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3a4166; text-wrap: pretty">A 2ª edição da Corrida do Legislativo é realizada pela Câmara Municipal de Goianésia, em parceria com o Sistema OCB/GO, para incentivar o esporte, a saúde e a convivência entre as famílias goianesienses. São 3km ou 5km pelas principais avenidas da cidade, com inscrição gratuita.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 28px">
+      <div style="display: flex; align-items: center; gap: 16px; padding: 18px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E8E8EA; box-shadow: 0 8px 22px rgba(8,16,80,.06)">
+        <div style="flex: 0 0 auto; width: 62px; height: 62px; border-radius: 999px; background: #E8E8EA; display: flex; align-items: center; justify-content: center">
+          <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><circle cx="8" cy="20" r="6" fill="#2074EF"></circle><circle cx="32" cy="20" r="6" fill="none" stroke="#2074EF" stroke-width="3"></circle><rect x="12" y="18.5" width="16" height="3" fill="#2074EF"></rect></svg>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 3px">
+          <h3 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; font-size: 23px; text-transform: uppercase; color: #081050">3km ou 5km</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #5b6182">Escolha a distância que combina com o seu preparo.</p>
+        </div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 16px; padding: 18px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E8E8EA; box-shadow: 0 8px 22px rgba(8,16,80,.06)">
+        <div style="flex: 0 0 auto; width: 62px; height: 62px; border-radius: 999px; background: #E8E8EA; display: flex; align-items: center; justify-content: center">
+          <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="#2074EF" stroke-width="3"></circle><rect x="12" y="18" width="16" height="4" rx="2" fill="#2074EF"></rect></svg>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 3px">
+          <h3 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; font-size: 23px; text-transform: uppercase; color: #081050">Inscrição gratuita</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #5b6182">Aberta a moradores de Goianésia e região.</p>
+        </div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 16px; padding: 18px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E8E8EA; box-shadow: 0 8px 22px rgba(8,16,80,.06)">
+        <div style="flex: 0 0 auto; width: 62px; height: 62px; border-radius: 999px; background: #E8E8EA; display: flex; align-items: center; justify-content: center">
+          <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="14" width="28" height="20" rx="3" fill="#2074EF"></rect><rect x="17" y="14" width="6" height="20" fill="#E8E8EA"></rect><rect x="12" y="8" width="16" height="6" rx="3" fill="#2074EF"></rect></svg>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 3px">
+          <h3 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; font-size: 23px; text-transform: uppercase; color: #081050">Kit do atleta</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #5b6182">Camiseta, número de peito e medalha na chegada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categorias" style="position: relative; background: #081050; padding: 52px 20px; overflow: hidden">
+    <img src="assets/barras.png" alt="" style="position: absolute; top: 26px; right: -18px; width: 130px; opacity: .25; pointer-events: none">
+    <div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <span style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .3em; color: #80D020">CATEGORIAS</span>
+      <h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 40px; line-height: .95; text-transform: uppercase; color: #FFFFFF">Escolha o seu desafio!</h2>
+    </div>
+    <div style="position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 0; margin-top: 22px">
+      <div style="padding: 30px 24px; border-radius: 24px; background: linear-gradient(150deg, #2074EF, #3B88FF); box-shadow: 0 16px 34px rgba(32,116,239,.32)">
+        <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 76px; line-height: .82; color: #FFFFFF">3<span style="font-size: 34px; letter-spacing: .04em"> KM</span></div>
+        <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: #EAF2FF">Ideal para quem está começando, para caminhantes e para toda a família.</p>
+      </div>
+      <div style="display: flex; align-items: center; justify-content: center; margin: -20px 0; z-index: 2">
+        <div style="width: 64px; height: 64px; border-radius: 999px; background: #2074EF; border: 5px solid #081050; display: flex; align-items: center; justify-content: center; font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 24px; color: #FFFFFF; animation: pulsa 3.4s ease-in-out infinite">OU</div>
+      </div>
+      <div style="padding: 30px 24px; border-radius: 24px; background: linear-gradient(150deg, #80D020, #69C78B); box-shadow: 0 16px 34px rgba(128,208,32,.28)">
+        <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 76px; line-height: .82; color: #081050">5<span style="font-size: 34px; letter-spacing: .04em"> KM</span></div>
+        <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: #08205a">Para quem já treina e quer testar o ritmo nas avenidas de Goianésia.</p>
+      </div>
+    </div>
+    <p style="margin: 26px 0 0; text-align: center; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .05em; text-transform: uppercase; color: #FFFFFF">Inscrição <span style="color: #80D020">100% gratuita</span> nas duas distâncias</p>
+  </section>
+
+  <section id="percurso" style="background: #E8E8EA; padding: 52px 20px">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; margin-bottom: 24px">
+      <span style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .3em; color: #2074EF">PERCURSO OFICIAL</span>
+      <h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 36px; line-height: .98; text-transform: uppercase; color: #081050">EM BREVE</h2>
+    </div>
+    <div style="border-radius: 22px; background: #FFFFFF; box-shadow: 0 14px 32px rgba(8,16,80,.12); overflow: hidden">
+      
+      
+    </div>
+    
+  </section>
+
+  <section id="inscricoes" style="background: #FFFFFF; padding: 52px 20px">
+    <div style="border-radius: 26px; background: linear-gradient(140deg, #80D020, #69C78B); padding: 34px 22px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; box-shadow: 0 18px 42px rgba(128,208,32,.28)">
+      <span style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #08205a">Inscrições abertas</span>
+      <h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 40px; line-height: .95; text-transform: uppercase; color: #081050">Inscrição 100% gratuita</h2>
+      <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #0b2a12">Garanta sua vaga para 22 de agosto e escolha entre 3km ou 5km no momento da inscrição.</p>
+      <sc-if value="{{ mostrarContagem }}" hint-placeholder-val="{{ true }}">
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%">
+          <div style="padding: 14px 4px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 10px 22px rgba(8,16,80,.14)">
+            <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 30px; line-height: 1; color: #081050">{{ dias }}</div>
+            <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6b7290">Dias</div>
+          </div>
+          <div style="padding: 14px 4px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 10px 22px rgba(8,16,80,.14)">
+            <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 30px; line-height: 1; color: #081050">{{ horas }}</div>
+            <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6b7290">Horas</div>
+          </div>
+          <div style="padding: 14px 4px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 10px 22px rgba(8,16,80,.14)">
+            <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 30px; line-height: 1; color: #081050">{{ minutos }}</div>
+            <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6b7290">Min</div>
+          </div>
+          <div style="padding: 14px 4px; border-radius: 16px; background: #FFFFFF; box-shadow: 0 10px 22px rgba(8,16,80,.14)">
+            <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 30px; line-height: 1; color: #081050">{{ segundos }}</div>
+            <div style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6b7290">Seg</div>
+          </div>
+        </div>
+      </sc-if>
+      <a href="#inscricoes" style="width: 100%; text-align: center; font-family: 'Saira Condensed', sans-serif; font-weight: 900; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; color: #FFFFFF; background: #FF5A2A; padding: 18px 20px; border-radius: 999px; box-shadow: 0 12px 28px rgba(255,90,42,.36); transition: transform .25s ease-in-out" style-active="transform: scale(.98); color: #FFFFFF">Inscrever-se agora</a>
+    </div>
+  </section>
+
+  <section id="apoiadores" style="background: #FFFFFF; padding: 8px 20px 52px">
+    <div style="border-radius: 24px; background: #FFFFFF; border: 1px solid #D4D4D8; box-shadow: 0 12px 30px rgba(8,16,80,.07); padding: 28px 20px; display: flex; flex-direction: column; gap: 26px">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 18px">
+        <span style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: #081050">Realização:</span>
+        <img src="assets/camara-lockup.png" alt="Câmara Municipal de Goianésia — Poder Legislativo, Gestão 2025-2026" style="height: 58px; width: auto">
+        <img src="assets/ocb-lockup.png" alt="Sistema OCB/GO" style="height: 34px; width: auto">
+      </div>
+      <div style="height: 1px; background: #D4D4D8"></div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 24px">
+        <span style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #081050; text-align: center">Apoio do cooperativismo goiano</span>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px 22px; width: 100%; align-items: center; justify-items: center">
+          <img src="assets/ap-sicoob-emprecred.png" alt="Sicoob Emprecred" style="width: 100%; max-width: 126px; height: auto">
+          <img src="assets/ap-sicoob-coopercred.png" alt="Sicoob Coopercred" style="width: 100%; max-width: 126px; height: auto">
+          <img src="assets/ap-sicoob-unicentro.png" alt="Sicoob UniCentro Norte Brasileiro" style="width: 100%; max-width: 140px; height: auto; grid-column: span 2">
+          <img src="assets/ap-cooperlatex.png" alt="Cooperlatex" style="width: 100%; max-width: 132px; height: auto">
+          <img src="assets/ap-coopervale.png" alt="Coopervale Logística" style="width: 100%; max-width: 136px; height: auto">
+          <img src="assets/ap-cagel.png" alt="Cagel" style="width: 100%; max-width: 62px; height: auto">
+          <img src="assets/ap-somos-coop.png" alt="Somos Coop" style="width: 100%; max-width: 108px; height: auto">
+          <img src="assets/ap-unimed-cerrado.png" alt="Unimed Cerrado" style="width: 100%; max-width: 126px; height: auto">
+          <img src="assets/ap-unimed.png" alt="Unimed" style="width: 100%; max-width: 118px; height: auto">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contato" style="position: relative; background: #081050; padding: 44px 20px 92px; overflow: hidden">
+    
+    <div style="display: flex; flex-direction: column; gap: 30px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <img src="assets/camara-lockup.png" alt="Câmara Municipal de Goianésia" style="height: 114px; width: 420px; filter: brightness(0) invert(1)">
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CEE6">Poder Legislativo de Goianésia — Gestão 2025-2026. Realização da Corrida do Legislativo em parceria com o Sistema OCB/GO.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <span style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #80D020">Contato</span>
+        <a href="https://camaragoianesia.go.gov.br" style="font-size: 17px; color: #FFFFFF; font-weight: 600" style-hover="color: #80D020">camaragoianesia.go.gov.br</a>
+        
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <span style="font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: #80D020">Redes sociais</span>
+        <a href="https://instagram.com/camaradegoianesia" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF; font-size: 16px; font-weight: 600" style-hover="color: #69C78B">
+          <span style="width: 44px; height: 44px; border-radius: 999px; background: #69C78B; display: flex; align-items: center; justify-content: center; flex: 0 0 auto">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="5" fill="none" stroke="#081050" stroke-width="2"></rect><circle cx="10" cy="10" r="4" fill="none" stroke="#081050" stroke-width="2"></circle><circle cx="14.6" cy="5.4" r="1.2" fill="#081050"></circle></svg>
+          </span>@camaradegoianesia
+        </a>
+        <a href="https://facebook.com/camaradegoianesia" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF; font-size: 16px; font-weight: 600" style-hover="color: #69C78B">
+          <span style="width: 44px; height: 44px; border-radius: 999px; background: #69C78B; display: flex; align-items: center; justify-content: center; flex: 0 0 auto">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 3.5h2.2V.9H12c-2.3 0-3.6 1.4-3.6 3.7v1.6H6.3v2.7h2.1V19h3V8.9h2.3l.4-2.7h-2.7V4.8c0-.9.4-1.3 1.1-1.3z" fill="#081050"></path></svg>
+          </span>@camaradegoianesia
+        </a>
+      </div>
+    </div>
+    <div style="margin-top: 30px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.16); display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #9AA2C6">
+      <span>Corrida do Legislativo — 2ª Edição · 22 de agosto</span>
+      <span>Câmara Municipal de Goianésia · Sistema OCB/GO</span>
+    </div>
+  </footer>
+
+  
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844},&quot;mostrarContagem&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Inscrições&quot;},&quot;dataEvento&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;2026-08-22T07:00:00-03:00&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Inscrições&quot;}}">
+class Component extends DCLogic {
+  state = { agora: Date.now(), menuAberto: false };
+  componentDidMount() {
+    this.t = setInterval(() => this.setState({ agora: Date.now() }), 1000);
+  }
+  componentWillUnmount() { clearInterval(this.t); }
+  renderVals() {
+    const alvo = new Date(this.props.dataEvento || '2026-08-22T07:00:00-03:00').getTime();
+    const d = Math.max(0, alvo - this.state.agora);
+    const p = (n) => String(n).padStart(2, '0');
+    return {
+      mostrarContagem: this.props.mostrarContagem ?? true,
+      dias: p(Math.floor(d / 86400000)),
+      horas: p(Math.floor((d % 86400000) / 3600000)),
+      minutos: p(Math.floor((d % 3600000) / 60000)),
+      segundos: p(Math.floor((d % 60000) / 1000)),
+      menuAberto: this.state.menuAberto,
+      alternarMenu: () => this.setState(s => ({ menuAberto: !s.menuAberto })),
+      fecharMenu: () => this.setState({ menuAberto: false })
+    };
+  }
+}
+</script>
+</body>
+</html>
